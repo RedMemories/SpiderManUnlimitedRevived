@@ -14,7 +14,7 @@ Spider-Man Unlimited was an always-online game: it downloaded its data at the fi
 
 Then I rebuilt, on the phone, the parts that used to live on the server:
 
-- recruiting from portals, ranking up and refilling stamina work offline, with the same odds and prices as the game data
+- recruiting from portals, ranking up and refilling stamina work offline. Portals are cheaper than in 2018, and you don't get copies of a Spider-Man you've already maxed out
 - every Spider-Man that you could only get from events is in a recruit portal now, so the whole collection is reachable
 - daily challenges and the daily login bonus work again, and they renew every day
 - everything is saved on the phone
@@ -29,7 +29,7 @@ It also runs like a modern app: full screen on today's tall displays, edge to ed
 
 The game is now fully offline, with no ads and no tracking, and it doesn't need any special permission. The buttons that sent you to services that don't exist anymore (Gameloft Connect, video ads, leaderboards, friends, customer care, privacy and terms pages) are gone. The old downloader is gone too: the game data is packed inside the APK, so there's nothing to download separately.
 
-The real-money store still opens, but every ISO-8 pack is free: tap it and the crystals are yours. If you'd rather earn them, just play: rewards and prices in the game are the same as before. The first pack also unlocks the VIP portals, as the game always promised, and they cost ISO-8 like before.
+The real-money store still opens, but every ISO-8 pack is free: tap it and the crystals are yours. If you'd rather earn them, just play: the better you score in a run, the more ISO-8 you get. The first pack also unlocks the VIP portals, as the game always promised, and they cost ISO-8 too.
 
 <p align="center">
   <a href="screenshots/store.png"><img src="screenshots/store.png" alt="ISO-8 store" width="240"></a>
@@ -39,13 +39,34 @@ The real-money store still opens, but every ISO-8 pack is free: tap it and the c
 
 When I publish a new version, a small notice appears on the main menu, and tapping it opens the release page. That check is the only thing the app does online, and only once a day.
 
-**Not there yet:** time-limited events came from the server, so the EVENTS menu is empty for now. Their Spider-Men are already in the recruit portals; playing the events themselves from that menu is planned for an update.
+## Events
+
+The events came from Gameloft's servers too, so I rebuilt their calendar on the phone:
+
+- **EVENTS menu:** 6 events at a time (New York 2099, Venom, Vulture and more), new ones every 3 days, on the event missions of the original game
+- **SPECIAL EVENT map:** a separate map with 13 missions, 3 special ones, its own story and bosses. It lasts 4 weeks, then starts again. There are two:
+  - **Symbiote World**, with Venom, Carnage and Scream
+  - **World 2099**, with Morlun, Daemos and Goblin 2099. The last version of the game had lost the goals of these missions: some come from videos of the original, the others are mine
+
+If you've just started the game, the SPECIAL EVENT button appears later, when the game unlocks it.
+
+## Save and options
+
+Tap the **REVIVED** logo on the main menu to:
+
+- **export** your save to a file and **import** it, for example on a new phone
+- choose which special event map to play
+- change a few options, like going back to the original portal prices
+
+Every release also has an optional **100% save** with everything unlocked. It replaces your progress, so export yours first.
 
 ## Install
 
-1. Download the APK from **Releases**
+1. Download the APK from **[Releases](https://github.com/RedMemories/SpiderManUnlimitedRevived/releases/latest)**: `SpiderManUnlimitedRevived.apk` if you don't have the game yet, `SpiderManUnlimitedRevived-update.apk` if you already have it
 2. Install it
 3. Open it. The first launch takes a few seconds to unpack the game, after that it starts right away
+
+To update, install over the old version without uninstalling it: your progress is kept.
 
 No PC, no extra downloads, no account.
 
