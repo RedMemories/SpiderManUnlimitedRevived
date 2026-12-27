@@ -46,7 +46,7 @@ The events came from Gameloft's servers too, so I rebuilt their calendar on the 
 - **EVENTS menu:** 6 events at a time (New York 2099, Venom, Vulture and more), new ones every 3 days, on the event missions of the original game
 - **SPECIAL EVENT map:** a separate map with 13 missions, 3 special ones, its own story and bosses. It lasts 4 weeks, then starts again. There are two:
   - **Symbiote World**, with Venom, Carnage and Scream
-  - **World 2099**, with Morlun, Daemos and Goblin 2099. The last version of the game had lost the goals of these missions: some come from videos of the original, the others are mine
+  - **World 2099**, in three chapters of 16 missions, with Morlun, Daemos, Karn, Solus and Goblin 2099. The last version of the game had lost the goals of these missions: some come from the original texts and videos, the others are mine
 
 If you've just started the game, the SPECIAL EVENT button appears later, when the game unlocks it.
 
