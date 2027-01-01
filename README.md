@@ -50,12 +50,32 @@ The events came from Gameloft's servers too, so I rebuilt their calendar on the 
 
 If you've just started the game, the SPECIAL EVENT button appears later, when the game unlocks it.
 
+## Mods: your own skins and characters
+
+<p align="center">
+  <a href="screenshots/mods.png"><img src="screenshots/mods.png" alt="Mods window" width="240"></a>
+  &nbsp;
+  <a href="screenshots/new-character.png"><img src="screenshots/new-character.png" alt="A new character" width="240"></a>
+</p>
+
+From version 2.2 you can change the game's suits and add new characters right from the app. Tap the **REVIVED** logo on the main menu, then **Mods (skins and characters)**:
+
+- **Install a mod:** tap **Add a mod**, choose a ZIP or a picture from your phone, then **Restart game**
+- **Make a skin:** tap **Save a suit as a picture**, paint over it in any drawing app, then add it with **Add a mod**
+- **Create a new character:** choose the Spider-Man to start from, write a name and pick the pictures. He joins your collection without replacing anyone
+- **Share:** tap **Share** next to a character to save him as a ZIP for your friends
+
+The original files never change, and you can turn each mod off when you like. New characters are also written in your save, so export it first: the app reminds you.
+
+**[Full guide, with the format for mod makers →](MODS.md)**
+
 ## Save and options
 
 Tap the **REVIVED** logo on the main menu to:
 
 - **export** your save to a file and **import** it, for example on a new phone
 - choose which special event map to play
+- add [mods](#mods-your-own-skins-and-characters)
 - change a few options, like going back to the original portal prices
 
 Every release also has an optional **100% save** with everything unlocked. It replaces your progress, so export yours first.
