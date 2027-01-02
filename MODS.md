@@ -1,12 +1,13 @@
-# Mods: skins and new characters
+# Mods: skins, voices and new characters
 
-Everything is done in the app, on the phone: no PC, no modified APK, no game files to touch. You need **Revived 2.2** or newer, and **2.4** or newer for mods with their own 3D models.
+Everything is done in the app, on the phone: no PC, no modified APK, no game files to touch. You need **Revived 2.2** or newer. Mods with their own 3D models need **2.4**, and voices need **2.5**.
 
-Tap the **REVIVED** logo on the main menu, then **Mods (skins and characters)**.
+Tap the **REVIVED** logo on the main menu, then **Mods (skins, voices and characters)**.
 
 - [Add a mod](#add-a-mod)
 - [Make a skin](#make-a-skin)
 - [Create a new character](#create-a-new-character)
+- [Give a character a new voice](#give-a-character-a-new-voice)
 - [Share what you made](#share-what-you-made)
 - [Good to know](#good-to-know)
 - [For mod makers: what goes in the ZIP](#for-mod-makers-what-goes-in-the-zip)
@@ -14,8 +15,8 @@ Tap the **REVIVED** logo on the main menu, then **Mods (skins and characters)**.
 
 ## Add a mod
 
-1. Tap **Add a mod** and choose the file from your phone. It can be a **ZIP** or one or more **pictures** (PNG, JPG, WEBP, TGA)
-2. If a picture has a name the game doesn't know, Revived asks **who wears it**: choose the Spider-Man
+1. Tap **Add a mod** and choose the file from your phone. It can be a **ZIP**, one or more **pictures** (PNG, JPG, WEBP, TGA) or one or more **sounds** (MP3, OGG, WAV, M4A and the other formats Android can play)
+2. If a picture has a name the game doesn't know, Revived asks **who wears it**: choose the Spider-Man. For a sound it asks **who says it** and **when**
 3. Tap **Restart game**
 
 In the same window you can turn each mod on or off, or remove it with **✕**. If two mods change the same thing, the one added last wins.
@@ -42,9 +43,25 @@ A new character is **added** to your collection and doesn't replace anyone. He h
 
 He joins your collection at rank 1. His duplicates, to rank him up, come from **Recruit → Special**, in the portal with the name of his rarity: *Common*, *Uncommon*, *Rare*, *Epic*, *Legendary* and *Infinite* (the ones without a number), or *Garden of the Titans*.
 
+## Give a character a new voice
+
+Any Spider-Man can say your lines, including the characters you created. The others keep their own voice, even if they share it with him.
+
+1. Tap **Give a character a new voice** and choose who it's for
+2. Choose **when** he says it: when you pick him for the team, when he jumps, attacks, gets hurt, wins and so on
+3. Choose one or more sounds. With more than one, the game picks a line at random and never says the same one twice in a row
+4. Repeat for the other moments, then tap **Restart game**
+
+Where you don't add anything, the original voice stays. If you'd rather not hear it at all, tap **Silence all the other original lines**.
+
+Each sound can last up to 20 seconds and weigh up to 8 MB. Short lines work best: in a run there's always something happening. The volume follows the sound effects slider in the game's settings.
+
+To remove the lines for a moment, tap that moment again, then **Remove them**. To remove the whole voice, tap **✕** next to it.
+
 ## Share what you made
 
 - **A character:** tap **Share** next to his name to save him as a ZIP. Anyone with Revived 2.2 can add it with **Add a mod**
+- **A voice:** tap **Share** next to it to save it as a ZIP. Anyone with Revived 2.5 can add it with **Add a mod**. If it's the voice of a character you created, sharing the character includes it
 - **A skin:** just send the picture, with its original file name
 
 ## Good to know
@@ -66,10 +83,53 @@ Put the files in the ZIP with **the same name they have in the game**. Folders d
 | What | File name | Notes |
 |---|---|---|
 | Suit | `SpidermanMorales_D.tga` | see the [list of suits](#list-of-suits). PNG, JPG and WEBP are fine too: `SpidermanMorales_D.png` |
+| Normal map, specular, shadow ramp | `SpidermanMorales_N.tga`, `SpidermanMorales_S.tga`, `shadowRamp_….tga` | the name the game uses for that suit. PNG works too. See [the other textures](#the-other-textures-of-a-suit). Needs Revived 2.5 |
 | Card | `Costume_Ultimate_R4.png` | the base name in the list. A portrait picture is put in the original frame, a square one replaces the whole card, frame included |
 | Texts | `spiderman_text_en` | the whole text file of one language |
 | Models and the rest | `mesh_*.bdae`, `suit_*.bdae`… | in the 64-bit format of the 4.6 game. Models from older 32-bit versions are skipped. Needs Revived 2.4 |
 | Whole data files | `file000013.dat` | Revived takes only what's different from the original |
+
+### The other textures of a suit
+
+Besides the main picture (`_D`), a suit can have a normal map (`_N`, the relief), a specular map (`_S`, the shine) and a shadow ramp (`shadowRamp`, the colors of light and shadow).
+
+- **With the name the game uses**, each one goes to its place by itself
+- **With a name of your own**, end it with `_N` or `_S`, or start it with `shadowRamp`: `mysuit_D.png`, `mysuit_N.png`, `mysuit_S.png`, `shadowRamp_mysuit.png`. Revived asks who wears the suit only once
+- **Some suits share a map with others.** If you add yours with a name of your own, only the suit you choose changes
+- **If a model names a texture that the game doesn't have**, put that texture in the same ZIP. If it's missing, Revived tells you: without it, the suit can turn black
+
+### Voices
+
+A `voice` folder, with one folder for each character and the sounds inside:
+
+```
+voice/
+  Costume_Agent_Anti_V_R5/
+    attack_1.mp3
+    attack_2.mp3
+    hurt_1.ogg
+    select.wav
+    mute.txt
+```
+
+The folder is named after the suit in the [list](#list-of-suits), like `AGENT ANTI-VENOM`, or after one of its base names. The name of the file says when the line is played:
+
+| File name | When |
+|---|---|
+| `select` | you choose him for the team, or tap him in My Team |
+| `start` | he enters the action |
+| `place` | he reaches a new place, like Oscorp |
+| `jump` | he jumps |
+| `attack` | he attacks |
+| `combo` | he keeps a combo going |
+| `closecall` | he dodges at the last moment |
+| `hurt` | he gets hurt |
+| `death` | he is defeated |
+| `pickup` | he collects mission items |
+| `win` | he wins or levels up |
+| `lose` | he fails the mission |
+
+Add a number for more than one line: `attack_1`, `attack_2`. An empty `mute.txt` silences all his other original lines. The names of the game's own events work too, like `EVO_ARRIVE_OSCORP.mp3`, if you want a line for just one of them.
 
 ### New characters
 
@@ -94,10 +154,14 @@ A ZIP with a `character.json` and the pictures next to it:
 | `suit` | required | the suit picture, painted on the texture of `base` |
 | `model` | optional | his own 3D model, like `mesh.bdae`, rigged on the skeleton of `base`. It must be in the 64-bit format of the 4.6 game. Textures it names that the game doesn't have are taken from the same folder, by file name. Needs Revived 2.4 |
 | `normal` | optional | the normal map, painted on the one of `base`. Needs Revived 2.4 |
+| `specular` | optional | the specular map, painted on the one of `base`. Needs Revived 2.5 |
+| `ramp` | optional | the shadow ramp. Needs Revived 2.5 |
 | `card` | optional | the card picture, better if portrait |
 | `comic` | optional | first appearance, up to 60 characters |
 | `bio` | optional | the story, up to 600 characters |
 | `id` | optional | 4 to 16 letters and numbers, different for each character. Revived recognizes the character by this: don't change it when you update your mod, or players lose his rank |
+
+To give him a voice, put a `voice` folder next to his `character.json`, with the sounds directly inside: `voice/attack_1.mp3`. The names are the same as in [Voices](#voices).
 
 To put more characters in one ZIP, give each one his own folder with his `character.json` and pictures.
 
