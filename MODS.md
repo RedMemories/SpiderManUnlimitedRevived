@@ -1,6 +1,6 @@
 # Mods: skins and new characters
 
-Everything is done in the app, on the phone: no PC, no modified APK, no game files to touch. You need **Revived 2.2** or newer.
+Everything is done in the app, on the phone: no PC, no modified APK, no game files to touch. You need **Revived 2.2** or newer, and **2.4** or newer for mods with their own 3D models.
 
 Tap the **REVIVED** logo on the main menu, then **Mods (skins and characters)**.
 
@@ -68,7 +68,7 @@ Put the files in the ZIP with **the same name they have in the game**. Folders d
 | Suit | `SpidermanMorales_D.tga` | see the [list of suits](#list-of-suits). PNG, JPG and WEBP are fine too: `SpidermanMorales_D.png` |
 | Card | `Costume_Ultimate_R4.png` | the base name in the list. A portrait picture is put in the original frame, a square one replaces the whole card, frame included |
 | Texts | `spiderman_text_en` | the whole text file of one language |
-| Models and the rest | `mesh_*.bdae`, `suit_*.bdae`… | in the game's own format |
+| Models and the rest | `mesh_*.bdae`, `suit_*.bdae`… | in the 64-bit format of the 4.6 game. Models from older 32-bit versions are skipped. Needs Revived 2.4 |
 | Whole data files | `file000013.dat` | Revived takes only what's different from the original |
 
 ### New characters
@@ -92,6 +92,8 @@ A ZIP with a `character.json` and the pictures next to it:
 | `name` | required | up to 40 characters |
 | `base` | required | who he starts from: body, moves, abilities and rarity. Take it from the [list of suits](#list-of-suits) |
 | `suit` | required | the suit picture, painted on the texture of `base` |
+| `model` | optional | his own 3D model, like `mesh.bdae`, rigged on the skeleton of `base`. It must be in the 64-bit format of the 4.6 game. Textures it names that the game doesn't have are taken from the same folder, by file name. Needs Revived 2.4 |
+| `normal` | optional | the normal map, painted on the one of `base`. Needs Revived 2.4 |
 | `card` | optional | the card picture, better if portrait |
 | `comic` | optional | first appearance, up to 60 characters |
 | `bio` | optional | the story, up to 600 characters |

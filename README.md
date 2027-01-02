@@ -43,7 +43,7 @@ When I publish a new version, a small notice appears on the main menu, and tappi
 
 The events came from Gameloft's servers too, so I rebuilt their calendar on the phone:
 
-- **EVENTS menu:** 6 events at a time (New York 2099, Venom, Vulture and more), new ones every 3 days, on the event missions of the original game
+- **EVENTS menu:** 6 events at a time (New York 2099, Venom, Spider-Queen, Jennix, Vulture and more), new ones every 3 days, on the event missions of the original game
 - **SPECIAL EVENT map:** a separate map with 13 missions, 3 special ones, its own story and bosses. It lasts 4 weeks, then starts again. There are two:
   - **Symbiote World**, with Venom, Carnage and Scream
   - **World 2099**, in three chapters of 16 missions, with Morlun, Daemos, Karn, Solus and Goblin 2099. The last version of the game had lost the goals of these missions: some come from the original texts and videos, the others are mine. The final rewards are the original ones
@@ -62,7 +62,7 @@ From version 2.2 you can change the game's suits and add new characters right fr
 
 - **Install a mod:** tap **Add a mod**, choose a ZIP or a picture from your phone, then **Restart game**
 - **Make a skin:** tap **Save a suit as a picture**, paint over it in any drawing app, then add it with **Add a mod**
-- **Create a new character:** choose the Spider-Man to start from, write a name and pick the pictures. He joins your collection without replacing anyone
+- **Create a new character:** choose the Spider-Man to start from, write a name and pick the pictures. He joins your collection without replacing anyone. From version 2.4 a mod can also bring his own 3D model
 - **Share:** tap **Share** next to a character to save him as a ZIP for your friends
 
 The original files never change, and you can turn each mod off when you like. New characters are also written in your save, so export it first: the app reminds you.
@@ -76,7 +76,7 @@ Tap the **REVIVED** logo on the main menu to:
 - **export** your save to a file and **import** it, for example on a new phone
 - choose which special event map to play
 - add [mods](#mods-your-own-skins-and-characters)
-- change a few options, like going back to the original portal prices
+- change a few options, like easier story goals or the original portal prices
 
 Every release also has an optional **100% save** with everything unlocked. It replaces your progress, so export yours first.
 
